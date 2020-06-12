@@ -33,128 +33,18 @@ Langsung ke Latihan untuk memantapkan pemahaman. Kali ini akan membuat Form Data
 ![Screenshot (43)](https://user-images.githubusercontent.com/62317330/84509338-21f72a00-acf6-11ea-82ae-79e4ce461046.png)
 
 2. Menjalankan aplikasi xampp
+
 ![Screenshot (44)](https://user-images.githubusercontent.com/62317330/84509654-9cc04500-acf6-11ea-9905-380006819ded.png)
 
 3. Memulai membuat scrip PHP pada Notepad++. Simpan file dengan nama _Form.php_ pada folder PHP yang telah dibuat. Script PHP sebagai berikut :
 
-`<!DOCTYPE HTML>  
-<html>
-<head>
-<style>
-.error {color: #FF0000;}
-</style>
-</head>
-<body> <table border ="1" cellspacing="0" cellpadding="4"   width="50%"> 
+![Screenshot (49)](https://user-images.githubusercontent.com/62317330/84514728-11e34880-acfe-11ea-9791-11f19740a0ff.png)
 
-<?php
-// define variables and set to empty values
-$nameErr = $nimErr = $genderErr = $websiteErr = "";
-$name = $nim = $gender = $prodi = $website = "";
+![Screenshot (50)](https://user-images.githubusercontent.com/62317330/84514735-1576cf80-acfe-11ea-8693-dc37e78a64a5.png)
 
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-  
-  if (empty($_POST["nim"])) {
-    $nimErr = "nim is required"; 
-  } else {
-    $nim = test_input($_POST["nim"]);
-//validate input, apabila mengandung huruf maka akan keluar kalimat tersebut atau terjadi error
-    if (!filter_var($nim, FILTER_VALIDATE_INT)) {
-      $nimErr = "Invalid nim format";
-    }
-  }
-   
-   if (empty($_POST["name"])) {
-    $nameErr = "Name is required";
-  } else {
-    $name = test_input($_POST["name"]);
-    //validate input, apabila mengandung angka maka akan keluar kalimat tersebut atau terjadi error
-    if (!preg_match("/^[a-zA-Z ]*$/",$name)) {
-      $nameErr = "Only letters and white space allowed";
-    }
-  }
-   
-  if (empty($_POST["gender"])) {
-    $genderErr = "Gender is required";
-  } else {
-    $gender = test_input($_POST["gender"]);
-  }
-   
+![Screenshot (53)](https://user-images.githubusercontent.com/62317330/84517278-a7cca280-ad01-11ea-95dd-2427398eac88.png)
 
-  if (isset($_POST["prodi"])) {
-  $prodi = test_input($_POST["prodi"]);
-}
-
-}
-
-function test_input($data) {
-  $data = trim($data);
-  $data = stripslashes($data);
-  $data = htmlspecialchars($data);
-  return $data;
-}
-?>
-
-<h2>FORM DATA MAHASISWA</h2>
-<p><span class="error">* required field</span></p>
-<form method="post" action="<?php echo htmlspecialchars($_SERVER["PHP_SELF"]);?>">  
-  
-  NIM : <input type="text" name="nim" value="<?php echo $nim;?>">
-  <span class="error">* <?php echo $nimErr;?></span>
-  <br><br>
-  
-  Nama : <input type="text" name="name" value="<?php echo $name;?>">
-  <span class="error">* <?php echo $nameErr;?></span>
-  <br><br>
-  
-  Jenis Kelamin :
-  <input type="radio" name="gender" <?php if (isset($gender) && $gender=="Perempuan") echo "checked";?> value="Perempuan">Perempuan
-  <input type="radio" name="gender" <?php if (isset($gender) && $gender=="Laki-Laki") echo "checked";?> value="Laki-Laki">Laki-Laki
-  <span class="error">* <?php echo $genderErr;?></span>
-  <br><br>
-
-  
-  Program Studi :
-  <SELECT NAME="prodi" id= "prodi" >
-  <OPTION VALUE="FISIKA"  > FISIKA </OPTION>
-  <OPTION VALUE="BIOLOGI"  >BIOLOGI </OPTION>
-  <OPTION VALUE="MATEMATIKA"  >MATEMATIKA </OPTION>
-  <OPTION VALUE="SISTEM INFORMASI"   >SISTEM INFORMASI </OPTION>
-  </SELECT>
-  <br><br>
-  
-  <br><br>
-  
-  <input type="submit" name="submit" value="Submit">  
-  
-</form>
-//pemanggilan hasil input
-
-<?php echo "<h2>Your Input:</h2>" ?>
-
-<tr>
-<td>NIM</td>
-<td><?php echo $nim ?> </td>
-</tr>
-
-<tr>
-<td>NAMA</td>
-<td><?php echo $name ?> </td>
-</tr>
-
-<tr>
-<td>JENIS KELAMIN</td>
-<td><?php echo $gender ?> </td>
-</tr>
-
-<tr>
-<td>PROGRAM STUDI</td>
-<td><?php echo $_POST["prodi"] ?> </td>
-</tr>
-
-</table>
-
-</body>
-</html>`
+![Screenshot (52)](https://user-images.githubusercontent.com/62317330/84514753-1d367400-acfe-11ea-9cd8-2eb4da380ce8.png)
 
 Berikut merupakan gambar dari file _Form.php_ :
 ![Screenshot (46)](https://user-images.githubusercontent.com/62317330/84511312-e9a51b00-acf8-11ea-84a9-0abffed797f2.png)
@@ -168,3 +58,35 @@ Berikut merupakan hasil running dari program php yang telah di buat :
 Jangan salah menuliskan link webserver yang terdiri dari nama file yang dituju. Sistem kerja dari program tersebut adalah menginputkan NIM, Nama yang tidak mengandung angka, memilih jenis kelamin, memilih program studi, kemudian submit data yang hasilnya berupa tabel dari semua data yang telah dimasukkan.
 
 ### * Latihan 2
+Sama seperti latihan satu hanya saja pada latihan dua input data dan hasil output terpisah menjadi dua file yang berbeda. Langsung saja ke tahapan pembuatan program PHP : 
+
+1. Membuat file berekstensi *.php dengan nama _formmhs.php_ yang disimpan di dalam folder PHP. File _formmhs.php_ berisi script code php khusus input data, sebagai berikut : 
+
+![Screenshot (54)](https://user-images.githubusercontent.com/62317330/84517787-52dd5c00-ad02-11ea-9396-4ea9412c6fe4.png)
+
+![Screenshot (55)](https://user-images.githubusercontent.com/62317330/84517794-553fb600-ad02-11ea-8ec7-54f9d95c45c1.png)
+
+![Screenshot (56)](https://user-images.githubusercontent.com/62317330/84517805-58d33d00-ad02-11ea-843e-ca33db5621a5.png)
+
+![Screenshot (57)](https://user-images.githubusercontent.com/62317330/84517816-5c66c400-ad02-11ea-93d3-acd0042f7738.png)
+
+2. Kemudian, membuat file kedua dengan nama _Mhs.php_ yang disimpan di dalam folder PHP. File tersebut berisikan script code php khusus tabel output atau tampilan hasil input data, sebagai berikut : 
+
+![Screenshot (58)](https://user-images.githubusercontent.com/62317330/84518316-1bbb7a80-ad03-11ea-9cee-3d5d592b9c75.png)
+
+3. Jalankan program. Berikut merupakan tampilan dari hasil running dari program : 
+
+**Hasil running file formmhs.php** yaitu file yang menampilkan form input data mahasiswa 
+
+![Screenshot (59)](https://user-images.githubusercontent.com/62317330/84518657-9c7a7680-ad03-11ea-8306-52b574a6c43f.png)
+
+**Hasil running file Mhs.php** yaitu file yang menampilkan hasil data setelah dilakukan submit data
+
+![Screenshot (60)](https://user-images.githubusercontent.com/62317330/84518664-9e443a00-ad03-11ea-80c0-b2321ec05b10.png)
+
+4. File _formmhs.php_ dapat terhubung dengan file _Mhs.php_ karena pada bagian action yang berada pada file _formmhs.php_ diisi dengan nama file _Mhs.php_ sehingga keduanya dapat terhubung. Saat menginputkan data pada webserver _formmsh.php_ kemudian mengklik _submit_ maka akan berpindah ke page _Mhs.php_ yang menampilkan hasil data dari penginputan sebelumnya.
+
+![Screenshot (61)](https://user-images.githubusercontent.com/62317330/84520113-a0a79380-ad05-11ea-9ff8-c64225d5766a.png)
+
+## Penutup
+Kesimpulan dari ulasan ini adalah semua bahasa pemograman memiliki karakteristik tersendiri, namun pada dasarnya semua bahasa pemograman memiliki dasar yang sama. Bahasa Pemograman PHP dapat dipelajari lebih lanjut untuk memperkaya pengetahuan dan meningkatkan kemampuan. Semoga dengan ulasan ini dapat memberikan manfaat dan keberkahan bagi yang membaca. Terimakasi atas waktunya semoga kita tetap dalam lindungan Allah.SWT Ammin ...
