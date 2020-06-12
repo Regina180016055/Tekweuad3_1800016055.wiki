@@ -1,8 +1,8 @@
-# **Bahasa Pemograman PHP**
+# **Bahasa Pemrograman PHP**
 
-## Tentang Bahasa Pemograman PHP
+## Tentang Bahasa Pemrograman PHP
 
-PHP merupakan salah satu bahasa pemograman dari sekian banyak bahasa pemograman, pada umumnya sama namun memiliki karakteristik yang berbeda-beda serta kelebihan dan kekurangan masing-masing bahasa pemograman komputer. > PHP adalah singkatan dari "PHP: Hypertext Prepocessor", yaitu bahasa pemrograman yang digunakan secara luas untuk penanganan pembuatan dan pengembangan sebuah situs web dan bisa digunakan bersamaan dengan HTML. PHP diciptakan oleh Rasmus Lerdorf pertama kali tahun 1994. Pada awalnya PHP adalah singkatan dari "Personal Home Page Tools". Selanjutnya diganti menjadi FI ("Forms Interpreter"). Sejak versi 3.0, nama bahasa ini diubah menjadi "PHP: Hypertext Prepocessor" dengan singkatannya "PHP". PHP versi terbaru adalah versi ke-5. 
+PHP merupakan salah satu bahasa Pemrograman dari sekian banyak bahasa pemograman, pada umumnya sama namun memiliki karakteristik yang berbeda-beda serta kelebihan dan kekurangan masing-masing bahasa pemograman komputer. > PHP adalah singkatan dari "PHP: Hypertext Prepocessor", yaitu bahasa pemrograman yang digunakan secara luas untuk penanganan pembuatan dan pengembangan sebuah situs web dan bisa digunakan bersamaan dengan HTML. PHP diciptakan oleh Rasmus Lerdorf pertama kali tahun 1994. Pada awalnya PHP adalah singkatan dari "Personal Home Page Tools". Selanjutnya diganti menjadi FI ("Forms Interpreter"). Sejak versi 3.0, nama bahasa ini diubah menjadi "PHP: Hypertext Prepocessor" dengan singkatannya "PHP". PHP versi terbaru adalah versi ke-5. 
 
 ### * Penulisan Program dengan Bahasa PHP
 Penulisan program dengan bahasa PHP dapat dilakukan pada teks editor pada umumnya, tidak ada aplikasi teks editor yang secara khusus digunakan untuk menggunakan bahasa PHP. Sehingga dapat digunakan pada teks editor yang berfungsi untuk menulis code program. Disimpan dengan menggunakan ekstensi *.php . Program PHP dapat dijalan dengan menggunakan webserver atau dijalankan di localhost dengan menjalankan xampp terlebih dahulu, kemudian masuk ke local host web server dan masukkan nama file yang ingin dijalankan pada bar search. Berikut merupakan contoh kode php dasar :
